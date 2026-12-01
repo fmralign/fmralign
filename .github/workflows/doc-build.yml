@@ -39,7 +39,9 @@ jobs:
         run: uv venv
 
       - name: Install Dependencies
-        run: uv pip install --resolution lowest-direct -e ".[doc]"
+        run:
+          uv pip install --resolution lowest-direct -e ".[doc]"
+          uv pip install --upgrade --prerelease nilearn
 
       - name: Build Sphinx documentation
         working-directory: docs
