@@ -33,18 +33,19 @@ jobs:
 
       - name: Install uv and set the python version
         uses: astral-sh/setup-uv@v7
-      - name: Set up Python
-        run: uv python install 3.11
-      - name: Install Venv
-        run: uv venv
+
+      - name: Setup python
+        uses: actions/setup-python@v7
+        with:
+            python-version: 3.11
 
       - name: Install Dependencies
         run:
-          uv pip install --prerelease allow -e ".[doc]"
+          uv tool install tox --with=tox-uv
 
       - name: Build Sphinx documentation
         working-directory: docs
-        run: uv run python -m sphinx --builder html . _build/html --verbose --color --fail-on-warning --keep-going --show-traceback --nitpicky
+        run: tox run -e doc -- html
 
       - name: Upload Sphinx docs artifact
         uses: actions/upload-artifact@v7

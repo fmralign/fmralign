@@ -35,7 +35,7 @@ html:
 	# These two lines make the build a bit more lengthy, and the
 	# the embedding of images more robust
 	rm -rf $(BUILDDIR)/html/_images
-	$(SPHINXBUILD) -b html $(ALLSPHINXOPTS) $(BUILDDIR)/html
+	$(SPHINXBUILD) --builder html $(ALLSPHINXOPTS) $(BUILDDIR)/html --fail-on-warning --keep-going --show-traceback --nitpicky
 	touch $(BUILDDIR)/html/.nojekyll
 	@echo
 	@echo "Build finished. The HTML pages are in $(BUILDDIR)/html."
@@ -46,15 +46,6 @@ html-noplot:
 	touch $(BUILDDIR)/html/.nojekyll
 	@echo
 	@echo "Build finished. The HTML pages are in $(BUILDDIR)/html."
-
-html-strict:
-	# Build html documentation using a strict mode: Warnings are
-	# considered as errors.
-	rm -rf $(BUILDDIR)/html/_images
-	$(SPHINXBUILD) --builder html $(ALLSPHINXOPTS) $(BUILDDIR)/html --fail-on-warning --keep-going --show-traceback -n
-	touch $(BUILDDIR)/html/.nojekyll
-	@echo
-	@echo "Strict build finished. The HTML pages are in $(BUILDDIR)/html."
 
 dirhtml:
 	$(SPHINXBUILD) --builder dirhtml $(ALLSPHINXOPTS) $(BUILDDIR)/dirhtml
