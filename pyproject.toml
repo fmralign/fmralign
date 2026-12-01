@@ -52,7 +52,7 @@ dynamic = ["version"]
 license = { file = "LICENSE" }
 name = "fmralign"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 [project.optional-dependencies]
 # For the ot solvers
