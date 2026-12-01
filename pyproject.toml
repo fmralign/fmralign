@@ -22,7 +22,8 @@ doc = [
     "sphinx-gallery>=0.18.0",
     "sphinxcontrib-bibtex>=2.6.3",
     "sphinxext-opengraph>=0.9.1",
-    "furo>=2024.8.6"
+    "furo>=2024.8.6",
+    "nilearn>=0.14.1"
 ]
 # For running unit and docstring tests
 test = [

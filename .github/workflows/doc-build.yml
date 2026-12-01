@@ -34,14 +34,13 @@ jobs:
       - name: Install uv and set the python version
         uses: astral-sh/setup-uv@v7
       - name: Set up Python
-        run: uv python install 3.10
+        run: uv python install 3.11
       - name: Install Venv
         run: uv venv
 
       - name: Install Dependencies
         run:
-          uv pip install --resolution lowest-direct -e ".[doc]"
-          uv pip install --upgrade --prerelease allow nilearn
+          uv pip install --prerelease allow --resolution lowest-direct -e ".[doc]"
 
       - name: Build Sphinx documentation
         working-directory: docs
