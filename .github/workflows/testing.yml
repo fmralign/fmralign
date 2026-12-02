@@ -9,6 +9,10 @@ on:
     branches:
       - "*"
 
+# Force to use color
+env:
+    FORCE_COLOR: true
+
 permissions:
   contents: read
 
