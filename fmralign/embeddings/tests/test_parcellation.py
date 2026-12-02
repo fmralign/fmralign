@@ -15,6 +15,7 @@ def test_get_labels():
     """Test get_labels function on Nifti, and surfs
     with various clusterings."""
     img, mask_img = random_niimg((7, 6, 8, 5))
+    # TODO (nilearn>=0.15) remove standardize=None
     masker = NiftiMasker(mask_img=mask_img, standardize=None).fit()
 
     methods = ["kmeans", "ward", "hierarchical_kmeans", "rena"]
@@ -45,6 +46,7 @@ def test_get_labels():
 
     # check surface image
     img = surf_img(5)
+    # TODO (nilearn>=0.15) remove standardize=None
     masker = SurfaceMasker(standardize=None).fit(img)
     labels = get_labels(img, masker, n_pieces)
     assert len(np.unique(labels)) == 2
