@@ -39,13 +39,9 @@ jobs:
         with:
             python-version: 3.11
 
-      - name: Install Dependencies
-        run:
-          uv tool install tox --with=tox-uv
-
       - name: Build Sphinx documentation
         working-directory: docs
-        run: tox run -e doc -- html
+        run: uvx --with tox-uv tox -e doc -- html
 
       - name: Upload Sphinx docs artifact
         uses: actions/upload-artifact@v7
