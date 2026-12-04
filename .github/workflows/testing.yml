@@ -9,6 +9,10 @@ on:
     branches:
       - "*"
 
+# Force to use color
+env:
+    FORCE_COLOR: true
+
 permissions:
   contents: read
 
@@ -69,6 +73,30 @@ jobs:
         run: |
           uv venv
           uv pip install --resolution lowest-direct -e ".[test]"
+
+      - name: Test with pytest
+        run: uv run pytest --cov --cov-report=xml
+
+  test_pre:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.15"]
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install uv and set the python version
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          enable-cache: true
+
+      - name: Install dependencies
+        run: |
+          uv venv
+          uv pip install --prerelease allow -e ".[test]"
 
       - name: Test with pytest
         run: uv run pytest --cov --cov-report=xml
