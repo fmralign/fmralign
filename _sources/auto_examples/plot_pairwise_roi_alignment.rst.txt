@@ -118,16 +118,15 @@ First, we fetch and plot the complete atlas
 
     [fetch_atlas_yeo_2011] Dataset created in /home/runner/nilearn_data/yeo_2011_atlas
     [fetch_atlas_yeo_2011] Downloading data from https://zenodo.org/api/records/24531234/files/yeo_2011.zip/content ...
-    [fetch_atlas_yeo_2011]     Downloaded 696320 of 2659385 bytes (26.2%%, 00 HR 00 MIN 03 SEC remaining)
-    [fetch_atlas_yeo_2011]     Downloaded 1531904 of 2659385 bytes (57.6%%, 00 HR 00 MIN 02 SEC remaining)
-    [fetch_atlas_yeo_2011]     Downloaded 2433024 of 2659385 bytes (91.5%%, 00 HR 00 MIN 00 SEC remaining)
-    [fetch_atlas_yeo_2011]  ...done. (4 seconds, 0 min)
+    [fetch_atlas_yeo_2011]     Downloaded 843776 of 2659385 bytes (31.7%%, 00 HR 00 MIN 02 SEC remaining)
+    [fetch_atlas_yeo_2011]     Downloaded 1949696 of 2659385 bytes (73.3%%, 00 HR 00 MIN 01 SEC remaining)
+    [fetch_atlas_yeo_2011]  ...done. (3 seconds, 0 min)
 
     [fetch_atlas_yeo_2011] Extracting data from /home/runner/nilearn_data/yeo_2011_atlas/a3c1b16adce05b4838942dd8f2db8bb6/content...
     [fetch_atlas_yeo_2011] .. done.
 
 
-    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x731738e691d0>
+    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x7417c829ab10>
 
 
 
@@ -356,7 +355,7 @@ subject data, informed by another subject are greatly improved.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 10.095 seconds)
+   **Total running time of the script:** (0 minutes 6.316 seconds)
 
 
 .. _sphx_glr_download_auto_examples_plot_pairwise_roi_alignment.py:

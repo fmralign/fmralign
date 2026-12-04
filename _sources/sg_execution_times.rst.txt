@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**11:08.414** total execution time for 9 files **from all galleries**:
+**07:34.128** total execution time for 9 files **from all galleries**:
 
 .. container::
 
@@ -33,29 +33,29 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_plot_group_alignment.py` (``../examples/plot_group_alignment.py``)
-     - 05:02.199
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_plot_template_bias.py` (``../examples/plot_template_bias.py``)
-     - 02:09.332
+     - 03:41.456
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_decoding_simulation.py` (``../examples/plot_decoding_simulation.py``)
-     - 01:46.860
+     - 01:16.597
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_plot_pairwise_alignment.py` (``../examples/plot_pairwise_alignment.py``)
-     - 00:41.420
+   * - :ref:`sphx_glr_auto_examples_plot_template_bias.py` (``../examples/plot_template_bias.py``)
+     - 01:15.176
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_alignment_methods_benchmark.py` (``../examples/plot_alignment_methods_benchmark.py``)
-     - 00:40.065
+     - 00:24.162
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_plot_pairwise_alignment.py` (``../examples/plot_pairwise_alignment.py``)
+     - 00:24.130
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_surf_alignment.py` (``../examples/plot_surf_alignment.py``)
-     - 00:22.527
+     - 00:17.966
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_1d_template.py` (``../examples/plot_1d_template.py``)
-     - 00:15.206
+     - 00:07.933
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_pairwise_roi_alignment.py` (``../examples/plot_pairwise_roi_alignment.py``)
-     - 00:10.095
+     - 00:06.316
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_alignment_simulated_2D_data.py` (``../examples/plot_alignment_simulated_2D_data.py``)
-     - 00:00.709
+     - 00:00.393
      - 0.0
