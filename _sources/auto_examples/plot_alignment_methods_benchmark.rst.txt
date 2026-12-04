@@ -124,9 +124,9 @@ First, we fetch and plot the complete atlas
 
  .. code-block:: none
 
-    [fetch_atlas_yeo_2011] Dataset directory found: /home/runner/nilearn_data/yeo_2011
+    [fetch_atlas_yeo_2011] Dataset directory found: /home/runner/nilearn_data/yeo_2011_atlas
 
-    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x7f21cb3feb90>
+    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x73174e25e2d0>
 
 
 
@@ -284,30 +284,15 @@ We then organize the data in dictionaries of pairs of subjects names and data.
 
     /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:147: UserWarning: Converting masker to multi-masker for compatibility with Nilearn Parcellations class. This conversion does not affect the original masker. See https://github.com/nilearn/nilearn/issues/5926 for more details.
       labels = get_labels(source_train_imgs, roi_masker, n_pieces)
-    /home/runner/work/fmralign/fmralign/fmralign/embeddings/parcellation.py:136: UserWarning: Overriding provided-default estimator parameters with provided masker parameters :
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/fmralign/embeddings/parcellation.py:136: UserWarning: Overriding provided-default estimator parameters with provided masker parameters :
     Parameter mask_strategy :
         Masker parameter background - overriding estimator parameter epi
     Parameter smoothing_fwhm :
         Masker parameter None - overriding estimator parameter 4.0
 
       parcellation.fit(images_to_parcel)
-    /home/runner/work/fmralign/fmralign/.venv/lib/python3.10/site-packages/sklearn/cluster/_agglomerative.py:321: UserWarning: the number of connected components of the connectivity matrix is 11 > 1. Completing it to avoid stopping the tree early.
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/sklearn/cluster/_agglomerative.py:322: UserWarning: the number of connected components of the connectivity matrix is 11 > 1. Completing it to avoid stopping the tree early.
       connectivity, n_connected_components = _fix_connectivity(
-    /home/runner/work/fmralign/fmralign/fmralign/embeddings/parcellation.py:137: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      labels = masker.transform(parcellation.labels_img_).astype(int)
-    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:151: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      [roi_masker.transform(img) for img in source_train_imgs],
-    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:158: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      [roi_masker.transform(img) for img in source_test_imgs],
-    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:162: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      target_train = roi_masker.transform(target_train_img)
-    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:163: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      target_test = roi_masker.transform(target_test_img)
 
 
 
@@ -371,12 +356,11 @@ as the baseline.
 
  .. code-block:: none
 
-    /home/runner/work/fmralign/fmralign/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
       pearsonr(X_gt[:, vox], X_pred[:, vox])[
-    [KeOps] Warning : CUDA libraries not found or could not be loaded; Switching to CPU only.
-    /home/runner/work/fmralign/fmralign/.venv/lib/python3.10/site-packages/ot/bregman/_sinkhorn.py:902: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/ot/bregman/_sinkhorn.py:902: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
       warnings.warn(
-    /home/runner/work/fmralign/fmralign/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
       pearsonr(X_gt[:, vox], X_pred[:, vox])[
 
 
@@ -421,7 +405,7 @@ Plot the results
 
  .. code-block:: none
 
-    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:218: UserWarning: Non-finite values detected. These values will be replaced with zeros.
+    /home/runner/work/fmralign/fmralign/examples/plot_alignment_methods_benchmark.py:218: RuntimeWarning: Non-finite values detected. These values will be replaced with zeros.
       plotting.plot_stat_map(
 
 
@@ -441,7 +425,7 @@ smoothness in the transformation, resulting in slightly higher correlation value
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 39.796 seconds)
+   **Total running time of the script:** (0 minutes 40.065 seconds)
 
 
 .. _sphx_glr_download_auto_examples_plot_alignment_methods_benchmark.py:

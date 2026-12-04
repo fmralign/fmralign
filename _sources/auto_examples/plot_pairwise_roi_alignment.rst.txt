@@ -116,16 +116,18 @@ First, we fetch and plot the complete atlas
 
  .. code-block:: none
 
-    [fetch_atlas_yeo_2011] Dataset created in /home/runner/nilearn_data/yeo_2011
-    [fetch_atlas_yeo_2011] Downloading data from ftp://surfer.nmr.mgh.harvard.edu/pub/data/Yeo_JNeurophysiol11_MNI152.zip ...
-    [fetch_atlas_yeo_2011]     Downloaded 2031616 of ? bytes.
-    [fetch_atlas_yeo_2011]  ...done. (2 seconds, 0 min)
+    [fetch_atlas_yeo_2011] Dataset created in /home/runner/nilearn_data/yeo_2011_atlas
+    [fetch_atlas_yeo_2011] Downloading data from https://zenodo.org/api/records/24531234/files/yeo_2011.zip/content ...
+    [fetch_atlas_yeo_2011]     Downloaded 696320 of 2659385 bytes (26.2%%, 00 HR 00 MIN 03 SEC remaining)
+    [fetch_atlas_yeo_2011]     Downloaded 1531904 of 2659385 bytes (57.6%%, 00 HR 00 MIN 02 SEC remaining)
+    [fetch_atlas_yeo_2011]     Downloaded 2433024 of 2659385 bytes (91.5%%, 00 HR 00 MIN 00 SEC remaining)
+    [fetch_atlas_yeo_2011]  ...done. (4 seconds, 0 min)
 
-    [fetch_atlas_yeo_2011] Extracting data from /home/runner/nilearn_data/yeo_2011/622858b56913b19ae0865d9fa8ad47cc/Yeo_JNeurophysiol11_MNI152.zip...
+    [fetch_atlas_yeo_2011] Extracting data from /home/runner/nilearn_data/yeo_2011_atlas/a3c1b16adce05b4838942dd8f2db8bb6/content...
     [fetch_atlas_yeo_2011] .. done.
 
 
-    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x7f21d22ce980>
+    <nilearn.plotting.displays._slicers.OrthoSlicer object at 0x731738e691d0>
 
 
 
@@ -243,14 +245,6 @@ predict target test data.
 
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-    /home/runner/work/fmralign/fmralign/examples/plot_pairwise_roi_alignment.py:127: FutureWarning: boolean values for 'standardize' will be deprecated in nilearn 0.15.0.
-    Use 'zscore_sample' instead of 'True' or use 'None' instead of 'False'.
-      ) = roi_masker.transform(
-
 
 
 
@@ -290,7 +284,7 @@ alike the ground truth.
 
  .. code-block:: none
 
-    /home/runner/work/fmralign/fmralign/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+    /home/runner/work/fmralign/fmralign/.tox/doc/lib/python3.11/site-packages/fmralign/metrics.py:54: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
       pearsonr(X_gt[:, vox], X_pred[:, vox])[
 
 
@@ -346,9 +340,9 @@ Finally we plot both scores.
 
  .. code-block:: none
 
-    /home/runner/work/fmralign/fmralign/examples/plot_pairwise_roi_alignment.py:172: UserWarning: Non-finite values detected. These values will be replaced with zeros.
+    /home/runner/work/fmralign/fmralign/examples/plot_pairwise_roi_alignment.py:172: RuntimeWarning: Non-finite values detected. These values will be replaced with zeros.
       baseline_display = plotting.plot_stat_map(
-    /home/runner/work/fmralign/fmralign/examples/plot_pairwise_roi_alignment.py:176: UserWarning: Non-finite values detected. These values will be replaced with zeros.
+    /home/runner/work/fmralign/fmralign/examples/plot_pairwise_roi_alignment.py:176: RuntimeWarning: Non-finite values detected. These values will be replaced with zeros.
       display = plotting.plot_stat_map(
 
 
@@ -362,7 +356,7 @@ subject data, informed by another subject are greatly improved.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 7.216 seconds)
+   **Total running time of the script:** (0 minutes 10.095 seconds)
 
 
 .. _sphx_glr_download_auto_examples_plot_pairwise_roi_alignment.py:

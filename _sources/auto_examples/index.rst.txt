@@ -127,6 +127,23 @@ Examples
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="In this example, we simulate a group of subjects who share the same functional organization, but whose functional areas are located at slightly different places in each brain. This mimics the idiosyncratic topographies observed in real fMRI data, that anatomical registration cannot correct.">
+
+.. only:: html
+
+  .. image:: /auto_examples/images/thumb/sphx_glr_plot_1d_template_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/plot_1d_template`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Template alignment on simulated 1D data</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="In aligning, we search for a transformation, let&#x27;s call it R, between the source subject data X and the target data Y. X and Y are arrays of dimensions (n_voxels, n_samples) where each image is a sample. So we can see each signal as a distribution where each voxel as a point in a multidimensional functional space (each dimension is a sample).">
 
 .. only:: html
@@ -175,6 +192,7 @@ Examples
    /auto_examples/plot_pairwise_roi_alignment
    /auto_examples/plot_alignment_methods_benchmark
    /auto_examples/plot_surf_alignment
+   /auto_examples/plot_1d_template
    /auto_examples/plot_alignment_simulated_2D_data
    /auto_examples/plot_decoding_simulation
 
