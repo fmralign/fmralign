@@ -33,6 +33,10 @@ jobs:
 
       - name: Install uv and set the python version
         uses: astral-sh/setup-uv@v7
+      - name: Set up Python
+        run: uv python install 3.11
+      - name: Install Venv
+        run: uv venv
 
       - name: Setup python
         uses: actions/setup-python@v7
