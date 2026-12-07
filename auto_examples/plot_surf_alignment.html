@@ -345,7 +345,7 @@ Files is the list of paths for each subjects.
 df is a dataframe with metadata about each of them.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">from</span><span class="w"> </span><span class="nn">fmralign</span><span class="nn">.</span><span class="nn">fetch_example_data</span><span class="w"> </span><span class="kn">import</span> <span class="n">fetch_ibc_subjects_contrasts</span><span class="w">
 </span><span class="w">
-</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.10/library/stdtypes.html#list" title="list"><span class="n">files</span></a><span class="p">,</span> <a class="sphx-glr-backref-module-pandas sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html#pandas.DataFrame" title="pandas.DataFrame"><span class="n">df</span></a><span class="p">,</span> <a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.10/library/stdtypes.html#str" title="str"><span class="n">_</span></a> <span class="o">=</span> <span class="n">fetch_ibc_subjects_contrasts</span><span class="p">(</span><span class="p">[</span><span class="s2">&quot;</span><span class="s2">sub-01</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">sub-04</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">)</span><span class="w">
+</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.11/library/stdtypes.html#list" title="list"><span class="n">files</span></a><span class="p">,</span> <a class="sphx-glr-backref-module-pandas sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html#pandas.DataFrame" title="pandas.DataFrame"><span class="n">df</span></a><span class="p">,</span> <a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.11/library/stdtypes.html#str" title="str"><span class="n">_</span></a> <span class="o">=</span> <span class="n">fetch_ibc_subjects_contrasts</span><span class="p">(</span><span class="p">[</span><span class="s2">&quot;</span><span class="s2">sub-01</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">sub-04</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
 <div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>[get_dataset_dir] Dataset directory found: /home/runner/nilearn_data/ibc
 </pre></div>
@@ -1453,7 +1453,7 @@ the data on the surface and apply the learned alignment operator.</p>
 <p>We interpolate between the source and aligned images to visualize the
 alignment process. Notice how the individual idiocyncracies of the source
 subject are progressively removed.</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <a class="sphx-glr-backref-module-copy sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3.10/library/copy.html#copy.deepcopy" title="copy.deepcopy"><span class="n">deepcopy</span></a><span class="w">
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <a class="sphx-glr-backref-module-copy sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3.11/library/copy.html#copy.deepcopy" title="copy.deepcopy"><span class="n">deepcopy</span></a><span class="w">
 </span><span class="w">
 </span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span><span class="nn">.</span><span class="nn">pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span><span class="w">
 </span><span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib</span><span class="nn">.</span><span class="nn">animation</span><span class="w"> </span><span class="kn">import</span> <a class="sphx-glr-backref-module-matplotlib-animation sphx-glr-backref-type-py-class reference external" href="https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html#matplotlib.animation.FuncAnimation" title="matplotlib.animation.FuncAnimation"><span class="n">FuncAnimation</span></a><span class="w">
@@ -1464,7 +1464,7 @@ subject are progressively removed.</p>
 </span>    <span class="n">mesh_type</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">inflated</span><span class="s2">&quot;</span><span class="p">,</span><span class="w">
 </span><span class="p">)</span><span class="w">
 </span><span class="w">
-</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.10/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a> <span class="o">=</span> <span class="p">{</span><span class="w">
+</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.11/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a> <span class="o">=</span> <span class="p">{</span><span class="w">
 </span>    <span class="s2">&quot;</span><span class="s2">bg_map</span><span class="s2">&quot;</span><span class="p">:</span> <a class="sphx-glr-backref-module-nilearn-surface sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://nilearn.github.io/stable/modules/generated/nilearn.surface.SurfaceImage.html#nilearn.surface.SurfaceImage" title="nilearn.surface.SurfaceImage"><span class="n">fsaverage_sulcal</span></a><span class="p">,</span><span class="w">
 </span>    <span class="s2">&quot;</span><span class="s2">hemi</span><span class="s2">&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="s2">left</span><span class="s2">&quot;</span><span class="p">,</span><span class="w">
 </span>    <span class="s2">&quot;</span><span class="s2">view</span><span class="s2">&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="s2">lateral</span><span class="s2">&quot;</span><span class="p">,</span><span class="w">
@@ -1480,7 +1480,7 @@ subject are progressively removed.</p>
 </span><span class="k">def</span><span class="w"> </span><span class="nf">interpolate_surf_image</span><span class="p">(</span><span class="n">surf_img1</span><span class="p">,</span> <span class="n">surf_img2</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span><span class="p">:</span><span class="w">
 </span><span class="w">    </span><span class="sd">&quot;&quot;&quot;Interpolate two surface images.&quot;&quot;&quot;</span><span class="w">
 </span>    <span class="c1"># Create a new surface image with the same mesh as the input</span><span class="w">
-</span>    <span class="n">surf_img_interpolated</span> <span class="o">=</span> <a class="sphx-glr-backref-module-copy sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3.10/library/copy.html#copy.deepcopy" title="copy.deepcopy"><span class="n">deepcopy</span></a><span class="p">(</span><span class="n">surf_img1</span><span class="p">)</span><span class="w">
+</span>    <span class="n">surf_img_interpolated</span> <span class="o">=</span> <a class="sphx-glr-backref-module-copy sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3.11/library/copy.html#copy.deepcopy" title="copy.deepcopy"><span class="n">deepcopy</span></a><span class="p">(</span><span class="n">surf_img1</span><span class="p">)</span><span class="w">
 </span>    <span class="c1"># Interpolate the data</span><span class="w">
 </span>    <span class="k">for</span> <span class="n">hemi</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">&quot;</span><span class="s2">left</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">right</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">:</span><span class="w">
 </span>        <span class="n">surf_img_interpolated</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">parts</span><span class="p">[</span><span class="n">hemi</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="w">
@@ -1508,7 +1508,7 @@ subject are progressively removed.</p>
 </span>            <span class="n">surf_mesh</span><span class="o">=</span><a class="sphx-glr-backref-module-sklearn-utils sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/stable/modules/generated/sklearn.utils.Bunch.html#sklearn.utils.Bunch" title="sklearn.utils.Bunch"><span class="n">fsaverage_meshes</span></a><span class="p">[</span><span class="s2">&quot;</span><span class="s2">pial</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">,</span><span class="w">
 </span>            <span class="n">stat_map</span><span class="o">=</span><span class="n">surf_interpolated</span><span class="p">,</span><span class="w">
 </span>            <span class="n">figure</span><span class="o">=</span><a class="sphx-glr-backref-module-matplotlib-figure sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.html#matplotlib.figure.Figure" title="matplotlib.figure.Figure"><span class="n">fig</span></a><span class="p">,</span><span class="w">
-</span>            <span class="o">*</span><span class="o">*</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.10/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a><span class="p">,</span><span class="w">
+</span>            <span class="o">*</span><span class="o">*</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.11/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a><span class="p">,</span><span class="w">
 </span>        <span class="p">)</span><span class="w">
 </span>        <a class="sphx-glr-backref-module-matplotlib-pyplot sphx-glr-backref-type-py-function reference external" href="https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.suptitle.html#matplotlib.pyplot.suptitle" title="matplotlib.pyplot.suptitle"><span class="n">plt</span><span class="o">.</span><span class="n">suptitle</span></a><span class="p">(</span><span class="w">
 </span>            <span class="sa">f</span><span class="s2">&quot;</span><span class="s2">Interpolated audio sentence alpha=</span><span class="si">{</span><span class="n">alpha</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="w">
@@ -1519,7 +1519,7 @@ subject are progressively removed.</p>
 </span>            <span class="n">surf_mesh</span><span class="o">=</span><a class="sphx-glr-backref-module-sklearn-utils sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/stable/modules/generated/sklearn.utils.Bunch.html#sklearn.utils.Bunch" title="sklearn.utils.Bunch"><span class="n">fsaverage_meshes</span></a><span class="p">[</span><span class="s2">&quot;</span><span class="s2">pial</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">,</span><span class="w">
 </span>            <span class="n">stat_map</span><span class="o">=</span><a class="sphx-glr-backref-module-nilearn-surface sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://nilearn.github.io/stable/modules/generated/nilearn.surface.SurfaceImage.html#nilearn.surface.SurfaceImage" title="nilearn.surface.SurfaceImage"><span class="n">surf_audio_target</span></a><span class="p">,</span><span class="w">
 </span>            <span class="n">figure</span><span class="o">=</span><a class="sphx-glr-backref-module-matplotlib-figure sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.html#matplotlib.figure.Figure" title="matplotlib.figure.Figure"><span class="n">fig</span></a><span class="p">,</span><span class="w">
-</span>            <span class="o">*</span><span class="o">*</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.10/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a><span class="p">,</span><span class="w">
+</span>            <span class="o">*</span><span class="o">*</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3.11/library/stdtypes.html#dict" title="dict"><span class="n">plotting_params</span></a><span class="p">,</span><span class="w">
 </span>        <span class="p">)</span><span class="w">
 </span>        <a class="sphx-glr-backref-module-matplotlib-pyplot sphx-glr-backref-type-py-function reference external" href="https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.suptitle.html#matplotlib.pyplot.suptitle" title="matplotlib.pyplot.suptitle"><span class="n">plt</span><span class="o">.</span><span class="n">suptitle</span></a><span class="p">(</span><span class="s2">&quot;</span><span class="s2">Target image</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span><span class="w">
 </span><span class="w">
@@ -1714,42 +1714,42 @@ input[type=range].anim-slider {
 </style>
 
 <div class="animation">
-  <img id="_anim_img2db863fd0b754ffa9fa3e75f5903aead">
+  <img id="_anim_img8b4d60fd2f4a4f6c9fb349211819651a">
   <div class="anim-controls">
-    <input id="_anim_slider2db863fd0b754ffa9fa3e75f5903aead" type="range" class="anim-slider"
+    <input id="_anim_slider8b4d60fd2f4a4f6c9fb349211819651a" type="range" class="anim-slider"
            name="points" min="0" max="1" step="1" value="0"
-           oninput="anim2db863fd0b754ffa9fa3e75f5903aead.set_frame(parseInt(this.value));">
+           oninput="anim8b4d60fd2f4a4f6c9fb349211819651a.set_frame(parseInt(this.value));">
     <div class="anim-buttons">
-      <button title="Decrease speed" aria-label="Decrease speed" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.slower()">
+      <button title="Decrease speed" aria-label="Decrease speed" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.slower()">
           <i class="fa fa-minus"></i></button>
-      <button title="First frame" aria-label="First frame" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.first_frame()">
+      <button title="First frame" aria-label="First frame" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.first_frame()">
         <i class="fa fa-fast-backward"></i></button>
-      <button title="Previous frame" aria-label="Previous frame" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.previous_frame()">
+      <button title="Previous frame" aria-label="Previous frame" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.previous_frame()">
           <i class="fa fa-step-backward"></i></button>
-      <button title="Play backwards" aria-label="Play backwards" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.reverse_animation()">
+      <button title="Play backwards" aria-label="Play backwards" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.reverse_animation()">
           <i class="fa fa-play fa-flip-horizontal"></i></button>
-      <button title="Pause" aria-label="Pause" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.pause_animation()">
+      <button title="Pause" aria-label="Pause" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.pause_animation()">
           <i class="fa fa-pause"></i></button>
-      <button title="Play" aria-label="Play" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.play_animation()">
+      <button title="Play" aria-label="Play" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.play_animation()">
           <i class="fa fa-play"></i></button>
-      <button title="Next frame" aria-label="Next frame" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.next_frame()">
+      <button title="Next frame" aria-label="Next frame" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.next_frame()">
           <i class="fa fa-step-forward"></i></button>
-      <button title="Last frame" aria-label="Last frame" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.last_frame()">
+      <button title="Last frame" aria-label="Last frame" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.last_frame()">
           <i class="fa fa-fast-forward"></i></button>
-      <button title="Increase speed" aria-label="Increase speed" onclick="anim2db863fd0b754ffa9fa3e75f5903aead.faster()">
+      <button title="Increase speed" aria-label="Increase speed" onclick="anim8b4d60fd2f4a4f6c9fb349211819651a.faster()">
           <i class="fa fa-plus"></i></button>
     </div>
-    <form title="Repetition mode" aria-label="Repetition mode" action="#n" name="_anim_loop_select2db863fd0b754ffa9fa3e75f5903aead"
+    <form title="Repetition mode" aria-label="Repetition mode" action="#n" name="_anim_loop_select8b4d60fd2f4a4f6c9fb349211819651a"
           class="anim-state">
-      <input type="radio" name="state" value="once" id="_anim_radio1_2db863fd0b754ffa9fa3e75f5903aead"
+      <input type="radio" name="state" value="once" id="_anim_radio1_8b4d60fd2f4a4f6c9fb349211819651a"
              >
-      <label for="_anim_radio1_2db863fd0b754ffa9fa3e75f5903aead">Once</label>
-      <input type="radio" name="state" value="loop" id="_anim_radio2_2db863fd0b754ffa9fa3e75f5903aead"
+      <label for="_anim_radio1_8b4d60fd2f4a4f6c9fb349211819651a">Once</label>
+      <input type="radio" name="state" value="loop" id="_anim_radio2_8b4d60fd2f4a4f6c9fb349211819651a"
              checked>
-      <label for="_anim_radio2_2db863fd0b754ffa9fa3e75f5903aead">Loop</label>
-      <input type="radio" name="state" value="reflect" id="_anim_radio3_2db863fd0b754ffa9fa3e75f5903aead"
+      <label for="_anim_radio2_8b4d60fd2f4a4f6c9fb349211819651a">Loop</label>
+      <input type="radio" name="state" value="reflect" id="_anim_radio3_8b4d60fd2f4a4f6c9fb349211819651a"
              >
-      <label for="_anim_radio3_2db863fd0b754ffa9fa3e75f5903aead">Reflect</label>
+      <label for="_anim_radio3_8b4d60fd2f4a4f6c9fb349211819651a">Reflect</label>
     </form>
   </div>
 </div>
@@ -1759,9 +1759,9 @@ input[type=range].anim-slider {
   /* Instantiate the Animation class. */
   /* The IDs given should match those used in the template above. */
   (function() {
-    var img_id = "_anim_img2db863fd0b754ffa9fa3e75f5903aead";
-    var slider_id = "_anim_slider2db863fd0b754ffa9fa3e75f5903aead";
-    var loop_select_id = "_anim_loop_select2db863fd0b754ffa9fa3e75f5903aead";
+    var img_id = "_anim_img8b4d60fd2f4a4f6c9fb349211819651a";
+    var slider_id = "_anim_slider8b4d60fd2f4a4f6c9fb349211819651a";
+    var loop_select_id = "_anim_loop_select8b4d60fd2f4a4f6c9fb349211819651a";
     var frames = new Array(12);
 
   frames[0] = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA+gAAAMgCAYAAACwGEg9AAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90\
@@ -64524,7 +64524,7 @@ AANAQAcAAAAAYAAI6AAAAAAADMD/D313a/R4vRYFAAAAAElFTkSuQmCC\
     /* set a timeout to make sure all the above elements are created before
        the object is initialized. */
     setTimeout(function() {
-        anim2db863fd0b754ffa9fa3e75f5903aead = new Animation(frames, img_id, slider_id, 299.0,
+        anim8b4d60fd2f4a4f6c9fb349211819651a = new Animation(frames, img_id, slider_id, 299.0,
                                  loop_select_id);
     }, 0);
   })()
@@ -64533,7 +64533,7 @@ AANAQAcAAAAAYAAI6AAAAAAADMD/D313a/R4vRYFAAAAAElFTkSuQmCC\
   plotting.plot_surf_stat_map(
 </pre></div>
 </div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 17.966 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 17.277 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-plot-surf-alignment-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../_downloads/7f3e9d12ad06b317d586125843d70ff5/plot_surf_alignment.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_surf_alignment.ipynb</span></code></a></p>
