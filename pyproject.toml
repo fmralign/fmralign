@@ -27,7 +27,7 @@ doc = [
 # For running unit and docstring tests
 test = [
     "coverage>=7.0.0",
-    "pytest>=6.0.0",
+    "pytest>=9.0.0",
     "pytest-cov>=7.0.0",
     "numpydoc>=1.10.0",
     "fmralign[ot]"
@@ -80,12 +80,12 @@ allow-direct-references = true
 source = "vcs"
 
 [tool.pytest.ini_options]
-addopts = "-ra --strict-config --strict-markers --doctest-modules --showlocals --capture=no -v"
+addopts = "-ra --strict-config --strict-markers --doctest-modules --showlocals --capture=no -v -W error::FutureWarning"
 doctest_optionflags = "NORMALIZE_WHITESPACE ELLIPSIS"
 junit_family = "xunit2"
 log_cli_level = "INFO"
 log_level = "INFO"
-minversion = "6.0"
+minversion = "9.0"
 testpaths = ["fmralign"]
 xfail_strict = true
 

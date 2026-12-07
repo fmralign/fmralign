@@ -38,12 +38,14 @@ jobs:
       - name: Install Venv
         run: uv venv
 
-      - name: Install Dependencies
-        run: uv pip install --resolution lowest-direct -e ".[doc]"
+      - name: Setup python
+        uses: actions/setup-python@v7
+        with:
+            python-version: 3.11
 
       - name: Build Sphinx documentation
         working-directory: docs
-        run: uv run python -m sphinx --builder html . _build/html --verbose --color --fail-on-warning --keep-going --show-traceback --nitpicky
+        run: uvx --with tox-uv tox -e doc -- html
 
       - name: Upload Sphinx docs artifact
         uses: actions/upload-artifact@v7
